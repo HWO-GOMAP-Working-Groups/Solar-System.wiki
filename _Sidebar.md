@@ -1,4 +1,4 @@
-## [Solar System in Context](https://github.com/HWO-GOMAP-Working-Groups/Solar-System/wiki)
+## [Solar System in Context Home](https://github.com/HWO-GOMAP-Working-Groups/Solar-System/wiki)
 
 ### Meetings
 * [Solar System in Context WG](https://github.com/HWO-GOMAP-Working-Groups/Solar-System/wiki/Solar-System-in-Context-WG)

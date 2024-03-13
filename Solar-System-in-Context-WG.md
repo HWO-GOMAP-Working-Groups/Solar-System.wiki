@@ -23,4 +23,24 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
 * Sub-WG Membership and Survey
   * Task before us is crafting a survey to identify subWG participants and their level(s) of engagement.
 
+# Mar. 11, 2024
+## Agenda
+* SG management and organization.
+* Community follow-up survey.
+## Minutes
+* SGs agree to have “task” groups.
+  * Task groups are defined as being more-temporary in nature.
+  * Task groups are spun up to answer one question, then dissolve.
+  * SSO may need longer-term options, like sub-sub-groups.
+  * Note that task groups can span SGs, or even span WGs.
+  * Need to ensure habitable worlds properly spans Living Worlds and CharExo.
+  * Note: SG steering committees could be used to form a core SG.
+* Community survey
+  * Desire to have a way of indicating area(s) of expertise.
+  * Leadership experience question.
+  * Question that gets at “application” to be on SG steering committee.
+  * Do away with granular question about what they want to do.
+  * Question to sort people into observer/participant bins.
+
+
 

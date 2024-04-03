@@ -42,5 +42,32 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * Do away with granular question about what they want to do.
   * Question to sort people into observer/participant bins.
 
+# Apr. 02, 2024
+## Agenda
+* Homework: Review SSiC Survey Responses
+* Discussion of Expectations for SG Communications
+* Discussion of SG Science Case Development
+## Minutes
+* Steering Committee Formation
+  * Need to finalize the steering committees for each subgroup. 
+  * Ensuring a broad representation across institutions and expertise levels is crucial. 
+  * Discussed the importance of setting a deadline for steering committee invitations.
+  * Potential need for coordination among subgroups.
+* Science Case Development
+  * Goal of having at least one draft science case by the early June face-to-face meeting. 
+  * Select science cases that challenge the observatory’s capabilities and contribute to defining its specifications.
+* Communication Strategie
+  * Discussed various strategies for communicating both within the working groups and with the broader community. 
+  * Discussed using webinars to share updates and engage with the community
+  * Need to streamline the approach to updates.
+* Timeline and Deadlines
+  * Discussed a timeline for steering committees and science case development.
+  * Steering committees are built and meet in April.
+  * Science cases developed in May.
+* Concerns and Suggestions
+  * There were concerns about balancing the workload.
+  * Need to recruit and finalize steering committee memberships.
+  * Suggestions included ensuring institutional diversity.
+  * Need to protect novel scientific ideas within the collaborative environment.
 
 

@@ -70,4 +70,21 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * Suggestions included ensuring institutional diversity.
   * Need to protect novel scientific ideas within the collaborative environment.
 
+# Apr. 16, 2024
+## Agenda
+* Homework: Invite SG SC members; review GIG-provided SCDD materials
+* LC Communications Discussion
+* Discussion of SCDD Guide, Tracking, and Big Board
+* Opportunity for SSiC at AGU 2024 Fall Meeting
+## Minutes
+* Discussion of progress towards assembling SG SCs.
+  * Note that grad students should have advisor approval.
+  * GIG can send invitations.
+  * Poll SC invitees for telecon time at same time as invitation.
+* Presentation of GIG-created Science Case-related documents.
+  * Current Big Board science questions are from Decadal and its appendices.
+  * Should work to have SGs coordinate across Science Cases.
+* AGU session proposal
+  * SSiC enthusiastic about an AGU session.
+  * Should coordinate with LW WG
 

@@ -88,3 +88,26 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * SSiC enthusiastic about an AGU session.
   * Should coordinate with LW WG
 
+# Apr. 30, 2024
+## Agenda
+* Progress Reports on SCDDs.
+* Discussion of Potential SCDD Overlaps.
+## Minutes
+* Progress Reports
+  * B&E - Had SC Kick-Off; on track for May draft SCDD
+  * SSO - Had SC Kick-Off
+    * SCDD on Icy Moons
+    * SCDD on Venus
+    * SCDD on Uranus System
+  * ChEx - Had Kick-Off
+    * SCDD on Characterizing Habitability
+    * SCDD on Gaseous Exoplanets
+    * SCDD on Escape
+    * SCDD on Transiting Exoplanets
+  * D&A - SC Kick-Off Forthcoming
+* SCDD Overlaps
+  * ID'd Thematic Connections between SCDDs
+  * Agreed to Continue Monitoring Overlap
+  * Coronagraph WG wants Exozodi Collaboration with B&E
+
+

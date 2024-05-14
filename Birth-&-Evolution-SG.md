@@ -2,7 +2,7 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
 
 # Apr. 30, 2024
 ## Agenda
-* The Kick-off SC meeting for the Birth & Evolution SG
+* The kick-off SC meeting for the Birth & Evolution SG
   * Introduction
   * Overview (HWO, Charter, Schedule)
   * Science Case Development Document

@@ -7,10 +7,10 @@ This is a pre-pended running record of meeting agendas and notes for the Demogra
 * Refine down topics to 3-4 cases to focus on initially
 * Assign SC members to each science case for further development
 
-* Attendees: Malena Rice, Stephen Kane, Sarah Blunt, Eric Nielsen, Romy Rodriguez Martinez, Elisabeth Newton, Tansu Daylan, Sabina Sagynbayeva
-* Apologies: Jessie Christiansen
+Attendees: Malena Rice, Stephen Kane, Sarah Blunt, Eric Nielsen, Romy Rodriguez Martinez, Elisabeth Newton, Tansu Daylan, Sabina Sagynbayeva
+Apologies: Jessie Christiansen
 
-# Minutes:
-* Stephen reviewed relevant Planetary Science Decadal questions for this sub-group
+## Minutes:
+* Review of relevant Planetary Science Decadal questions for this sub-group
 * Review of science cases
 * Homework to note interest in particular science cases among the superset for whittling down

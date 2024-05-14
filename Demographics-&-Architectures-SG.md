@@ -1,6 +1,6 @@
 This is a pre-pended running record of meeting agendas and notes for the Demographics & Architectures SG under the Solar System in Context WG.
 
-May 13, 2024
+## May 13, 2024
 * Agenda: 
 ** Confirm that everyone has access to slack, Google drive folder, any other relevant documents
 ** Review ideas listed in the brainstorming document; check for any major gaps

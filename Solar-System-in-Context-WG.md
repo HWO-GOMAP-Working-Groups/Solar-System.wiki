@@ -110,4 +110,18 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * Agreed to Continue Monitoring Overlap
   * Coronagraph WG wants Exozodi Collaboration with B&E
 
-
+# May 14, 2024
+## Agenda
+* SCDD Round Robin
+* WG and SG Community Updates
+* Face-to-Face Break-Out Requests
+* WG Publication Agreements
+## Minutes
+* Each SG Reports on SCDDs
+  * ChEx has two under development
+  * SSO has 1--3 under development
+  * D&A is working with community to identify lead cases
+  * B&E has a developed SCDD on volatile delivery to Earths
+* Discussed communications options
+  * WG-wide email will be sent
+  * SGs can also email specific updates

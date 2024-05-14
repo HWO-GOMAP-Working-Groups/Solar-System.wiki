@@ -11,7 +11,7 @@ This is a pre-pended running record of meeting agendas and notes for the Birth &
 ## Agenda
 * Digest questions raised in Astro2020 decadal survey
 * Brainstorm big questions and/or key science cases that will be addressed by HWO
-* Assign leads/roles and discuss about the community involvements
+* Discuss about the community involvements
 ## Minutes
-* The kick-off meeting with the community members 
-  * create several breakout rooms, and SC members will handle the rooms
+* Will organize the kick-off meeting with the community members 
+  * create several breakout rooms, and SC members will lead discussion at the rooms

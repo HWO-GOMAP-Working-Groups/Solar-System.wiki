@@ -14,3 +14,28 @@ Apologies: Jessie Christiansen
 * Review of relevant Planetary Science Decadal questions for this sub-group
 * Review of science cases
 * Homework to note interest in particular science cases among the superset for whittling down
+
+# May 1, 2024
+## Agenda:
+* Introductions
+* Short status update HWO - START/key personnel/etc
+* Description of START goals for the next ~9 months
+* Science Case Definition Documents (SCDDs)
+  * Driving dates
+  * An example SCDD
+* Logistics for our steering committee (code of conduct, email, slack, google docs, etc)
+* Homework for next meeting - brainstorm potential science cases into the Big Board doc
+
+Attendees: Jessie Christiansen, Malena Rice, Stephen Kane, Sarah Blunt, Eric Nielsen, Romy Rodriguez Martinez, Elisabeth Newton, Tansu Daylan, Sabina Sagynbayeva
+
+## Minutes:
+* Introductions
+* Update on HWO START status
+* Introduction to Science Case Definition Documents
+  * Usage in defining the STM
+  * Example walkthrough 
+  * Homework: Brainstorm more science goals and objects to add to list
+  * Discussion of the breadth of science goals vs. science objectives
+* Logistics for the steering committee
+  * Discussion of code of conduct
+  * Discussion of primary form of communication 

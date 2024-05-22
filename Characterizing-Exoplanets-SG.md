@@ -19,7 +19,7 @@
 
 A running record of meeting notes for the Characterizing Exoplanets Sub Working Group.
 
-# Apr 25, 2025
+# April 25, 2025
 ## Minutes
 * Round of introductions
 * Overview of START/TAG
@@ -33,3 +33,13 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Atmospheric escape in UV and visible light
   * Planet transmission spectra, emission, and phase curve in the UV and visible light
 * Decision to have SC meeting every two weeks
+
+# May 8, 2025
+## Minutes
+* Discussion of potential science cases
+  * Atmospheric characterization of multiple planets in the same system
+  * Characterization of planet rings and satellites
+  * Distinguish between large rocky planets, water worlds, and gas dwarfs (impact of prior mass knowledge, Rayleigh scattering slope)
+* Timeline to develop SCDD No. 1: Mapping oceans, continents and rotation
+* Timeline to develop SCDD No. 2: Gas planets in reflected light
+* Incorporation of ExEP's "science metrics" studies into SCDDs

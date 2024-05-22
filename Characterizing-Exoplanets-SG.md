@@ -40,6 +40,18 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Atmospheric characterization of multiple planets in the same system
   * Characterization of planet rings and satellites
   * Distinguish between large rocky planets, water worlds, and gas dwarfs (impact of prior mass knowledge, Rayleigh scattering slope)
-* Timeline to develop SCDD No. 1: Mapping oceans, continents and rotation
-* Timeline to develop SCDD No. 2: Gas planets in reflected light
+* Timeline to develop SCDD on mapping oceans, continents and rotation
+* Timeline to develop SCDD on gas planets in reflected light
 * Incorporation of ExEP's "science metrics" studies into SCDDs
+
+# May 22, 2025
+## Minutes
+* Review SC meeting schedules in June
+* Decide to hold an all-member meeting on July 3, 8am Pacific = 11am Eastern
+* Preliminary lists of science cases and their core teams
+  * Gaseous planets in the reflected light (Michiel, Jason, Laura, Jo)
+  * Distinguish between large rocky planets, water worlds, and gas dwarfs, as well as types of rocky planets (Mario, Stephen, Josh, Renyu, Bruce)
+  * Identify rocky planets with liquid-water oceans (Nick, Ty, Jake)
+  * Atmospheric escape in UV and visible light (Leonado)
+  * Planet transmission spectra, emission, and phase curve in the UV and visible light (Hannah, Jo, Nick)
+* Review of SCDD on identifying rocky planets with liquid-water oceans

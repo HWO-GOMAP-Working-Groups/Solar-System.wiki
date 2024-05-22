@@ -1,23 +1,21 @@
-Steering Committee Members
+## Steering Committee Members
 
-Jo Barstow | Open University
-Nick Cowan | McGill University
-Mario Damiano | JPL
-Renyu Hu (Co-Chair) | JPL
-Stephen Kane | UC Riverside
-Josh Krissanson-Totten | University of Washington
-Tim Livengood | University of Maryland
-Jake Lustig-Yaeger | JHU/APL
-Bruce Macintosh | UC Santa Cruz
-Laura Mayorga | JHU/APL
-Michiel Min (Co-Chair) | SRON
-Lynnae Quick | NASA GSFC
-Tyler Robinson | University of Arizona
-Leonardo do Santos | STScI
-Hannah Wakeford | University of Bristol
-Jason Wang | Northwestern University
-
-
+* Jo Barstow | Open University
+* Nick Cowan | McGill University
+* Mario Damiano | JPL
+* Renyu Hu (Co-Chair) | JPL
+* Stephen Kane | UC Riverside
+* Josh Krissanson-Totten | University of Washington
+* Tim Livengood | University of Maryland
+* Jake Lustig-Yaeger | JHU/APL
+* Bruce Macintosh | UC Santa Cruz
+* Laura Mayorga | JHU/APL
+* Michiel Min (Co-Chair) | SRON
+* Lynnae Quick | NASA GSFC
+* Tyler Robinson | University of Arizona
+* Leonardo do Santos | STScI
+* Hannah Wakeford | University of Bristol
+* Jason Wang | Northwestern University
 
 A running record of meeting notes for the Characterizing Exoplanets Sub Working Group.
 

@@ -125,3 +125,15 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
 * Discussed communications options
   * WG-wide email will be sent
   * SGs can also email specific updates
+
+# May 28, 2024
+## Agenda
+* SCDD Round Robin
+* Publication Policies
+## Minutes
+* Each SG Reports on SCDDs
+  * SSO has icy worlds / UV on track for F2F
+  * D&A has several SCDDs, will down-select to F2F
+  * ChEx has five SCDDs in various states; surface characterization will be ready for F2F
+  * B&E has well-developed Earth / volatile delivery case; will use community to develop more
+* Agreed to remind SGs of AAS Ethics Policy relevant to publications

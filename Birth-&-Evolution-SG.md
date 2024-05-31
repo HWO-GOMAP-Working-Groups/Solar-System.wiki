@@ -16,3 +16,17 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
 ## Minutes
 * Will organize the kick-off meeting with the community members 
   * create several breakout rooms, and SC members will lead discussion at the rooms
+
+# May 29, 2024
+## Agenda
+* The 3rd SC meeting 
+  * Updates from SC members
+  * Organize the kick-off meeting with the community members
+  * Consider how to lead and organize your small groups
+  * Brainstorm any science cases that we want to work on going forward
+## Minutes
+* The kick-off meeting with the community members will be held in mid-June
+  * About 1 hours in total; 10-15 mins for intro; 30-40 mins for breakout room discussions; 10-15 mins for summary
+  * Different breakout rooms focus on different Astro2020 decadal questions; 3-4 breakout rooms in total
+  * SC members will serve as facilitators of breakout rooms
+  * Participants will have the opportunity to share their idea(s) on a spreadsheet during breakout room discussions

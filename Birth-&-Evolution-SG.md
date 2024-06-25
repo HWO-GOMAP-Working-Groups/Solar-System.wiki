@@ -30,3 +30,15 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
   * Different breakout rooms focus on different Astro2020 decadal questions; 3-4 breakout rooms in total
   * SC members will serve as facilitators of breakout rooms
   * Participants will have the opportunity to share their idea(s) on a spreadsheet during breakout room discussions
+
+# June 20, 2024
+## Agenda
+* The first community meeting 
+  * Overview (HWO, Charter, Schedule)
+  * Brainstorm science cases that will determine the engineering requirements for the observatory. 
+## Minutes
+* [Three scientific topics](https://docs.google.com/spreadsheets/d/1CNdu4NDfnygZMpCe64UWAQ65rV0-gBtF/edit?usp=sharing&ouid=108657770511673189495&rtpof=true&sd=true) discussed intensively
+  * Forming planets and planet formation cradles
+  * Accretion and spectroscopic variation
+  * Debris disk morphology and mineralogy
+* The next community meeting will be held over the summer

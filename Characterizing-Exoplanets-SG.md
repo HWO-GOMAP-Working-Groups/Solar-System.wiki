@@ -55,3 +55,9 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Atmospheric escape in UV and visible light (Leonado)
   * Planet transmission spectra, emission, and phase curve in the UV and visible light (Hannah, Jo, Nick)
 * Review of SCDD on identifying rocky planets with liquid-water oceans
+
+# June 5, 2024
+* START/TAG Meeting in Baltimore, MD
+
+# June 19, 2024
+* SC members tag up in person at the Exoplanet V conference in Leiden, Netherlands

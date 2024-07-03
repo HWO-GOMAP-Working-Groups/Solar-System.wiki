@@ -19,7 +19,7 @@
 
 A running record of meeting notes for the Characterizing Exoplanets Sub Working Group.
 
-# April 25, 2025
+# April 25, 2024
 ## Minutes
 * Round of introductions
 * Overview of START/TAG
@@ -34,7 +34,7 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Planet transmission spectra, emission, and phase curve in the UV and visible light
 * Decision to have SC meeting every two weeks
 
-# May 8, 2025
+# May 8, 2024
 ## Minutes
 * Discussion of potential science cases
   * Atmospheric characterization of multiple planets in the same system
@@ -44,7 +44,7 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * Timeline to develop SCDD on gas planets in reflected light
 * Incorporation of ExEP's "science metrics" studies into SCDDs
 
-# May 22, 2025
+# May 22, 2024
 ## Minutes
 * Review SC meeting schedules in June
 * Decide to hold an all-member meeting on July 3, 8am Pacific = 11am Eastern
@@ -60,4 +60,15 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * START/TAG Meeting in Baltimore, MD
 
 # June 19, 2024
-* SC members tag up in person at the Exoplanet V conference in Leiden, Netherlands
+* SC members tag up in person at the Exoplanets V conference in Leiden, Netherlands
+
+# July 3, 2024
+## Minutes
+* Update on the START/TAG status, HWO project office, and timeline for science case development documents (SCDDs)
+* Update on the status of SCDDs and discuss potential mission driving aspects
+  * Liquid-water oceans (advanced state. Incorporated comments from June F2F. Need to shuffle some text and revise the Table in physical parameters): S/N needed for limited integration time. IWA needed for the crescent phase
+  * Gaseous planets (starting, doing simulations): clouds and molecular characteristics. Polarized light phase curve
+  * Type of small planets (starting, doing simulations): separating gaseous versus rocky planets. Types of rocky planets? Living Worlds may be looking into that. Wavelength range
+  * Atmospheric escape (starting): rocky planet escape. UV spectroscopy
+  * Exoplanet transit (not started yet): Unique wavelength complementing JWST? Can focus on instrument capability that enables transit characterization broadly
+* Agree to shift the SC meeting by one week. 

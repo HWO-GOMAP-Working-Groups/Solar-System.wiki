@@ -1,5 +1,13 @@
 This is a pre-pended running record of meeting agendas and notes for the Demographics & Architectures SG under the Solar System in Context WG.
 
+# July 1, 2024
+## Agenda: 
+* Brief meeting to check in on status of SCDDs
+* Discussion of task group etiquette - do co-chairs need to be cc'ed? Not unless we're needed.
+
+Attendees: Jessie Christiansen, Eric Nielsen, Sabina Sagynbayeva
+Apologies: Malena Rice, Sarah Blunt, Tansu Daylan
+
 # May 13, 2024
 ## Agenda: 
 * Confirm that everyone has access to slack, Google drive folder, any other relevant documents

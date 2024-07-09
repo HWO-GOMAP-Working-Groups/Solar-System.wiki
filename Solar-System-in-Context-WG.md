@@ -147,3 +147,10 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
 * Attendees reported on highs/lows from F2F
 * Discussed prioritizing a limited number of key SCDDs in advance of mission office hand-off
 * Discussed SCDD overlaps, decided to attempt joint meeting with LW
+
+# Jul 09, 2024
+## Agenda
+* SCDD Round Robin
+* Potential for brown dwarf SCDD (postponed)
+## Minutes
+* Attendees discussed SCDD development.

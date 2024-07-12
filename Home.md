@@ -24,6 +24,9 @@ Leadership Committee:
 * [Meredith MacGregor](https://physics-astronomy.jhu.edu/directory/meredith-macgregor/), Johns Hopkins University
 * [Yasuhiro Hasegawa](https://science.jpl.nasa.gov/people/Hasegawa/), NASA Jet Propulsion Laboratory
 
+GIG Contact:
+* [Courtney Dressing](https://astro.berkeley.edu/people/courtney-dressing/), UC Berkeley
+
 ## Sub-Groups
 * Characterizing Exoplanets
 * Solar System Observations

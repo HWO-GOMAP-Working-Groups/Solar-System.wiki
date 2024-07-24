@@ -154,3 +154,18 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
 * Potential for brown dwarf SCDD (postponed)
 ## Minutes
 * Attendees discussed SCDD development.
+
+# Jul 23, 2024
+## Agenda
+* Intro to Super Simple Science Case Development Document (SSSCDD)
+* Review Science Case overlaps tracking sheet
+* Discuss SG publication policies
+* Need for exoplanet mass in SCDDs
+## Minutes
+* SSSCDD Introduction
+  * SSSCDD is a brief take on SCDDs
+  * SSSCDD is useful especially for non-primary science cases from SGs
+  * SSSCDD has space for describing work that needs TBD
+* SG members were introduced to overlap tracking sheet
+* SG members agreed to having WG Leadership Committee develop a publication contribution form
+* SG members were informed that tracking needs for exoplanet masses will be important for HWO architecture decisions

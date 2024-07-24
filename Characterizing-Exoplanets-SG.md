@@ -86,6 +86,6 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Giant planet polarization science cases and potential brown dwarf science cases may be put in the SS-SCDD
 * Updates on liquid water and atmospheric escape SCDDs
 * Discussion on giant planet science case's science focuses: energy budget inferred from albedo, molecular abundance, and cloud properties / Groups have done simulations on polarization, which would add information on where the cloud/haze is, and if there is phase curves, will be able to constrain the refractive index / we are simulating the phase curves
-* Updates on ``identify rocky planets'' SCDD: focusing on determining on the bulk atmospheric composition and size of the atmosphere / Need to understand both how to identify truly rocky ones and characterize water worlds, etc / need to consider whether we know the mass of the planet or maybe upper limits
+* Updates on "identify rocky planets" SCDD: focusing on determining on the bulk atmospheric composition and size of the atmosphere / Need to understand both how to identify truly rocky ones and characterize water worlds, etc / need to consider whether we know the mass of the planet or maybe upper limits
 * Discussion on potential BD SCDD: Aurora of BDs and giant planets from stratosphere - lyman-alpha emission with doppler broadening? And exospheric emissions of giant planets and also rocky planets
 

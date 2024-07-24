@@ -72,3 +72,10 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * Atmospheric escape (starting): rocky planet escape. UV spectroscopy
   * Exoplanet transit (not started yet): Unique wavelength complementing JWST? Can focus on instrument capability that enables transit characterization broadly
 * Agree to shift the SC meeting by one week. 
+
+# July 10, 2024
+## Minutes
+* Status update on atmospheric escape SCDD
+* Temperate/cold giant planets SCDD and discussion on polarization measurements)
+* Transiting exoplanets SCDD and discussion on phase curves of small planets
+* Potential brown dwarf SCDD

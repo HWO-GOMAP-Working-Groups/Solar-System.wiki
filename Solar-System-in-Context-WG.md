@@ -169,3 +169,18 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
 * SG members were introduced to overlap tracking sheet
 * SG members agreed to having WG Leadership Committee develop a publication contribution form
 * SG members were informed that tracking needs for exoplanet masses will be important for HWO architecture decisions
+
+# Aug 06, 2024
+## Agenda
+* SCDD SG Updates
+* SG Publication Co-Authorship
+* Steps for Finalizing SCDDs
+## Minutes
+* SCDD updates from:
+  * SSO: one near-final SCDD on icy worlds
+  * B&E: near-final SCDDs, some SSSCDDs
+* Agree to develop a co-authorship opt-in form
+* Near-final SCDDs:
+  * should be shared to Evgenya & Ty
+  * process for submitting to GIG is TBD
+  * driving SCDDs should be done by early Oct

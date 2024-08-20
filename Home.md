@@ -23,8 +23,6 @@ Leadership Committee:
 * [Richard Cartwright](https://scholar.google.com/citations?user=h2TCqhgAAAAJ&hl=en), Johns Hopkins University Applied Physics Laboratory
 * [Meredith MacGregor](https://physics-astronomy.jhu.edu/directory/meredith-macgregor/), Johns Hopkins University
 * [Yasuhiro Hasegawa](https://science.jpl.nasa.gov/people/Hasegawa/), NASA Jet Propulsion Laboratory
-
-GIG Contact:
 * [Courtney Dressing](https://astro.berkeley.edu/people/courtney-dressing/), UC Berkeley
 
 ## Sub-Groups

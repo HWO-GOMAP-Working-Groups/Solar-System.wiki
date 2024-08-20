@@ -184,3 +184,16 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * should be shared to Evgenya & Ty
   * process for submitting to GIG is TBD
   * driving SCDDs should be done by early Oct
+
+# Aug 20, 2024
+## Agenda
+* Mission Office Ask: What do we need? What is WG/SG future?
+* Updates on driving SCDDs.
+* LC Membership
+## Minutes
+* WG asks:
+  * Computation access?
+  * Connections to Joint-WG?
+  * Telecons for SCDDs?
+* SCDD updates.
+* CD added to LC.

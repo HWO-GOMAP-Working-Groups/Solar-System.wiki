@@ -89,3 +89,11 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * Updates on "identify rocky planets" SCDD: focusing on determining on the bulk atmospheric composition and size of the atmosphere / Need to understand both how to identify truly rocky ones and characterize water worlds, etc / need to consider whether we know the mass of the planet or maybe upper limits
 * Discussion on potential BD SCDD: Aurora of BDs and giant planets from stratosphere - lyman-alpha emission with doppler broadening? And exospheric emissions of giant planets and also rocky planets
 
+# August 21, 2024
+## Minutes
+* Updates on HWO project office, timelines of SCDDs, and engagement with the project office beyond Dec 2024
+* Scott Gaudi presented astrometry with HWO. Discussions of the S/N of the planetary mass that can be expected from HWO, and implications on FOV, astrometric measurements needed, and systematics. Discussions of the science cases where knowing the planetary mass precisely will make a substantial impact, including evolution of gaseous planets, identify rocky planets, and characterize rocky planets
+* Plan to reach out to the whole working group
+  * host a public telecon per science case (leader of the science case to pick a time)
+  * invite the whole working group to provide feedback to SCDD draft, with possibility to submit new SSSCDDs
+  * potentially invite the whole working group to co-sign SCDDs

@@ -60,3 +60,13 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
   * Protoplanet detections and mass growth/loss 
   * Debris disks and their properties
   * Linking planets atmospheric compostions back to origins
+
+# Aug 8, 2024
+## Agenda
+* The 5th SC meeting 
+  * Update about your science cases, team building, etc.
+  * Feedback on a draft Manuscript Contribution Form
+  * any pressing issues/concerns
+## Minutes
+* The first set of SCDDs
+  * Started to working

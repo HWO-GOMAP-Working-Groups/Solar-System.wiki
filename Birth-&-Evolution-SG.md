@@ -66,7 +66,17 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
 * The 5th SC meeting 
   * Update about your science cases, team building, etc.
   * Feedback on a draft Manuscript Contribution Form
-  * any pressing issues/concerns
 ## Minutes
 * The first set of SCDDs
-  * Started to working
+  * Work started
+
+# Aug 22, 2024
+## Agenda
+* The 6th SC meeting 
+  * Update about your science cases, team building, etc.
+  * Plan the second community meeting
+## Minutes
+* The first set of SCDDs
+  * Good progress made
+* The second community meeting
+  * Will be held in the week of Sept 23

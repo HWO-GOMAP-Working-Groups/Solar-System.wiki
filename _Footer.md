@@ -1,1 +1,2 @@
-Please feel free to contact Meredith MacGregor (mmacgregor@jhu.edu) and Yasuhiro Hasegawa (yasuhiro.hasegawa@jpl.nasa.gov)(mailto:yasuhiro.hasegawa@jpl.nasa.gov) if you'd like to be involved in this sub working group.
+Please feel free to contact Renyu Hu (renyu.hu@jpl.nasa.gov) and Michiel Min (M.Min@sron.nl)
+if you'd like to be involved in this sub working group.

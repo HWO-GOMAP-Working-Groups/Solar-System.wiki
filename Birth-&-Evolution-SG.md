@@ -42,3 +42,21 @@ A running record of meeting agendas and notes for the Birth & Evolution SG under
   * Accretion and spectroscopic variation
   * Debris disk morphology and mineralogy
 * The next community meeting will be held over the summer
+
+# July 11, 2024
+## Agenda
+* The 4th SC meeting 
+  * Discuss the publication policy
+  * Revise/update the first set of SCDDs.
+  * Assign lead(s) for the first set of SCDDs.
+## Minutes
+* The publication policy
+  * The attendees agreed to follow the [AAS policy](https://aas.org/policies/ethics#:~:text=Publication%20and%20Authorship,-As%20implicit%20conditions&text=All%20persons%20who%20have%20made,the%20research%20to%20be%20reported.)
+* Publication cost
+  * The leadership committee will ask NASA about it
+* The first set of SCDDs
+  * The origin of water and planetary system architecture
+  * Disk winds and (inner) protoplanetary disk evolution
+  * Protoplanet detections and mass growth/loss 
+  * Debris disks and their properties
+  * Linking planets atmospheric compostions back to origins

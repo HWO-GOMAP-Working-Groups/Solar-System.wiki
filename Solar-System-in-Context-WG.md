@@ -197,3 +197,11 @@ A running record of meeting agendas and notes for the Solar Systems in Context W
   * Telecons for SCDDs?
 * SCDD updates.
 * CD added to LC.
+
+# Sep 03, 2024
+## Agenda
+* Driving SCDDs Updates
+* Approach to SCDD Submission
+## Minutes
+* Short discussion of SCDDs
+* Developed timeline, protocols for SCDD submission

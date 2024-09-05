@@ -97,3 +97,14 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
   * host a public telecon per science case (leader of the science case to pick a time)
   * invite the whole working group to provide feedback to SCDD draft, with possibility to submit new SSSCDDs
   * potentially invite the whole working group to co-sign SCDDs
+
+# September 4, 2024
+## Minutes
+* JB Ruffio led a discussion of moderate to high-resolution spectroscopy: might relax starlight suppression requirement, improve inner working angle, more robust to false positives, and more detailed exoplanet characterization. should consider moderate resolution without losing the continuum. Discussed better measurement of O2 in exo-Earth, and isotopologues, spins, and 2d/3d atmospheric effects in giant planets
+* Review the progress of science cases
+  * Gas giants: steps 1, 2, and 3 ongoing and focusing on gas abundance and clouds. Will add polarization. May consider high spectral resolution as open-ended statements. Driving measurements: unlikely to push the wavelength coverage, may demand S/N and polarization
+  * Atmospheric escape: steps 1, 2, and 3 ongoing and focusing on escape from Earth-like planets. For now focusing on hydrogen escape. Oxygen and nitrogen escape require additional modeling. Driving measurements: likely drive wavelength range, resolution, and detector characteristics (dynamic range) in the UV
+Transit: steps 1 and 2. phase curve of tidally locked gas giants from reflected light 0.2-1 um to thermal infrared (up to 2 um). Measurement: long-time-period observations (~100 hours), simultaneous wavelength coverage. This would also allow spectral mapping of isolated brown dwarfs.
+  * Detect liquid-water ocean planet: essentially complete
+  * Identify rocky planets: steps 1, 2, and 3 ongoing. Focusing on determining whether the atmosphere is H2-dominated or N2/CO2/H2O/CO-dominated
+* All SC members are encouraged to read the SCDD drafts in the shared google folder. Aim at sharing complete draft with HWO project and broader community by October 2

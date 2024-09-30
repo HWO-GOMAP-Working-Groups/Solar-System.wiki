@@ -114,3 +114,11 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * Discussion about the Cold Ocean Planet Science Case: thinking about “super Europa” or “snowball Earth” and geysering activities supported by radiogenic and tidal heating. Aiming at detecting transient atmosphere, surface albedo variation, and thermal anomalies. Inferring ocean salinity via Na and K detections. Will consider the atmosphere and greenhouse heating and direct identification of this type of planet.
 * Discussion about the ExoVenus Science Case: thinking about both transmission and reflected light. Aiming at detecting SO2 in the UV, and also H2SO4 in the cloud droplets via slope in the visible wavelengths. Implications for IWA. Could also consider “unknown UV absorber” for a population of potential exo-Venus.
 * Discussion about plans for full-WG seminars. Will group science cases into 3 seminars from late September to late October.
+
+# September 30, 2024
+## Full-team meeting
+* Online attendance 45, meeting recording distributed to all working group members
+* Overview of the working group scope and deliverables, summary of the steering committee works (Renyu Hu)
+* Presentation of the draft SCDD on identifying rocky planets and water worlds among sub-Neptunes (Renyu Hu)
+* Presentation of the draft SCDD on detecting liquid-water oceans on rocky planets (Nic Cowan)
+* Discussion on the applications of polarized light measurements

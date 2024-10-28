@@ -122,3 +122,11 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * Presentation of the draft SCDD on identifying rocky planets and water worlds among sub-Neptunes (Renyu Hu)
 * Presentation of the draft SCDD on detecting liquid-water oceans on rocky planets (Nic Cowan)
 * Discussion on the applications of polarized light measurements
+
+# October 28, 2024
+## Full-team meeting
+* Online attendance 40, meeting recording distributed to all working group members
+* Overview of the working group scope, timeline, and deliverables (Michiel Min)
+* Presentation of the draft SCDD on Venus-like exoplanets (Stephen Kane)
+* Presentation of the draft SCDD on transiting exoplanets (Hannah Wakeford)
+* Presentation of the draft SCDD on directly imaged gas giants (Michiel Min)

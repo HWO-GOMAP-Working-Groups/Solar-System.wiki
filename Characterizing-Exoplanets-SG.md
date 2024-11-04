@@ -130,3 +130,9 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 * Presentation of the draft SCDD on Venus-like exoplanets (Stephen Kane)
 * Presentation of the draft SCDD on transiting exoplanets (Hannah Wakeford)
 * Presentation of the draft SCDD on directly imaged gas giants (Michiel Min)
+
+# November 4, 2024
+## Full-team meeting
+* Online attendance 20, meeting recording distributed to all working group members
+* Presentation of the draft SCDD on atmospheric escape (Leonardo dos Santos)
+* Presentation of the draft SCDD on cold ocean worlds (Lynnae Quick)

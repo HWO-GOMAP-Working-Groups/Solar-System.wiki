@@ -133,6 +133,6 @@ A running record of meeting notes for the Characterizing Exoplanets Sub Working 
 
 # November 4, 2024
 ## Full-team meeting
-* Online attendance 20, meeting recording distributed to all working group members
+* Online attendance 22, meeting recording distributed to all working group members
 * Presentation of the draft SCDD on atmospheric escape (Leonardo dos Santos)
 * Presentation of the draft SCDD on cold ocean worlds (Lynnae Quick)

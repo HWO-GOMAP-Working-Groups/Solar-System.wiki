@@ -1,5 +1,13 @@
 This is a pre-pended running record of meeting agendas and notes for the Demographics & Architectures SG under the Solar System in Context WG.
 
+# December 5, 2024
+## Agenda:
+* Updates on SCDD reviews
+* Updates on paper plans
+
+Attendees: Jessie Christiansen, Eric Nielson, Tansu Daylan, Stephen Kane, Elisabeth Newton, Sarah Blunt, Sabina Sagynbayeva, Caleb Harada
+Apologies: Malena Rice
+
 # July 1, 2024
 ## Agenda: 
 * Brief meeting to check in on status of SCDDs
